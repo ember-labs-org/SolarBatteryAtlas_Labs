@@ -4,6 +4,14 @@ An interactive map showing how well solar plus batteries can supply a constant 1
 
 Published on Ember Labs. Developed by the Ember Futures team.
 
+## Owner
+
+| Role | Person |
+| :-- | :-- |
+| Owner | Daan Walter and Ani |
+| Backup | Carla Brown |
+| Team | Ember Futures |
+
 ## Repository layout
 
 | Path | What it is |
