@@ -8,9 +8,8 @@ Published on Ember Labs. Developed by the Ember Futures team.
 
 | Role | Person |
 | :-- | :-- |
-| Owner | Daan Walter and Ani |
-| Backup | Carla Brown |
-| Team | Ember Futures |
+| Owner | Carla Brown |
+| Built by | Ember Futures team |
 
 ## Repository layout
 
